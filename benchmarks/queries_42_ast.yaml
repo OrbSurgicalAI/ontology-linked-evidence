@@ -1,0 +1,343 @@
+# CohortPredicate definitions (v1) for the 42 benchmark queries in Extended Data Tables 4-6.
+# Default filters: status=['asserted'], experiencer=['patient'].
+
+diagnosis_and_procedure_queries:
+  - query_id: dx_glioblastoma_main
+    label: "Glioblastoma as the main diagnosis"
+    table: "Extended Data Table 4"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "glioblastoma"
+
+  - query_id: dx_meningioma_main
+    label: "Meningioma as the main diagnosis"
+    table: "Extended Data Table 4"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "meningioma"
+
+  - query_id: dx_astrocytoma
+    label: "Astrocytoma"
+    table: "Extended Data Table 4"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "astrocytoma"
+
+  - query_id: dx_oligodendroglioma
+    label: "Oligodendroglioma"
+    table: "Extended Data Table 4"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "oligodendroglioma"
+
+  - query_id: dx_not_glioblastoma
+    label: "Not glioblastoma"
+    table: "Extended Data Table 4"
+    predicate:
+      version: 1
+      where:
+        type: and
+        args:
+          - type: concept
+            phrase: "central nervous system neoplasm"
+          - type: not
+            arg:
+              type: concept
+              phrase: "glioblastoma"
+
+  - query_id: proc_craniotomy
+    label: "Craniotomy"
+    table: "Extended Data Table 4"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "craniotomy"
+
+  - query_id: proc_left_craniotomy
+    label: "Left-sided craniotomy"
+    table: "Extended Data Table 4"
+    predicate:
+      version: 1
+      where:
+        type: exists
+        scope: assertion
+        where:
+          type: and
+          args:
+            - type: concept
+              phrase: "craniotomy"
+            - type: concept
+              phrase: "left"
+
+  - query_id: proc_right_craniotomy
+    label: "Right-sided craniotomy"
+    table: "Extended Data Table 4"
+    predicate:
+      version: 1
+      where:
+        type: exists
+        scope: assertion
+        where:
+          type: and
+          args:
+            - type: concept
+              phrase: "craniotomy"
+            - type: concept
+              phrase: "right"
+
+molecular_and_combined_queries:
+  - query_id: mol_idh_mutant
+    label: "IDH-mutant"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "IDH mutant"
+
+  - query_id: mol_idh_wildtype
+    label: "IDH-wildtype"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "IDH wildtype"
+
+  - query_id: mol_mgmt_documented
+    label: "MGMT promoter methylation result documented"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: or
+        args:
+          - type: concept
+            phrase: "MGMT promoter methylated"
+          - type: concept
+            phrase: "MGMT promoter unmethylated"
+
+  - query_id: mol_mgmt_methylated
+    label: "MGMT promoter methylated"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "MGMT promoter methylated"
+
+  - query_id: mol_mgmt_unmethylated
+    label: "MGMT promoter unmethylated"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "MGMT promoter unmethylated"
+
+  - query_id: mol_mgmt_methylated_and_idh_mutant
+    label: "MGMT promoter methylated and IDH-mutant"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: and
+        args:
+          - type: concept
+            phrase: "MGMT promoter methylated"
+          - type: concept
+            phrase: "IDH mutant"
+
+  - query_id: mol_tert_promoter_mutation
+    label: "TERT promoter mutation"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "TERT promoter mutation"
+
+  - query_id: mol_tp53_mutation
+    label: "TP53 mutation"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "TP53 mutation"
+
+  - query_id: mol_1p19q_codeletion
+    label: "1p/19q codeletion"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "1p/19q codeletion"
+
+  - query_id: mol_egfr_amplification
+    label: "EGFR amplification"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "EGFR amplification"
+
+  - query_id: mol_cdkn2a_deletion
+    label: "CDKN2A deletion"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "CDKN2A deletion"
+
+  - query_id: mol_chr10_loss
+    label: "Chromosome 10 copy-number loss"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "chromosome 10 loss"
+
+  - query_id: mol_atrx_loss
+    label: "ATRX loss"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: concept
+        phrase: "ATRX loss"
+
+  - query_id: mol_gbm_idh_wildtype
+    label: "Glioblastoma with IDH-wildtype status"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: and
+        args:
+          - type: concept
+            phrase: "glioblastoma"
+          - type: concept
+            phrase: "IDH wildtype"
+
+  - query_id: mol_glioma_idh_mutant
+    label: "Glioma with IDH-mutant status"
+    table: "Extended Data Table 5"
+    predicate:
+      version: 1
+      where:
+        type: and
+        args:
+          - type: concept
+            phrase: "glioma"
+          - type: concept
+            phrase: "IDH mutant"
+
+clinical_finding_queries:
+  - query_id: find_mass_effect
+    label: "Mass effect"
+    table: "Extended Data Table 6a"
+    predicate: { version: 1, where: { type: concept, phrase: "mass effect" } }
+
+  - query_id: find_mass
+    label: "Mass"
+    table: "Extended Data Table 6a"
+    predicate: { version: 1, where: { type: concept, phrase: "mass" } }
+
+  - query_id: find_lesion
+    label: "Lesion"
+    table: "Extended Data Table 6a"
+    predicate: { version: 1, where: { type: concept, phrase: "lesion" } }
+
+  - query_id: find_midline_shift
+    label: "Midline shift"
+    table: "Extended Data Table 6a"
+    predicate: { version: 1, where: { type: concept, phrase: "midline shift" } }
+
+  - query_id: find_left
+    label: "Left"
+    table: "Extended Data Table 6a"
+    predicate: { version: 1, where: { type: concept, phrase: "left" } }
+
+  - query_id: find_right
+    label: "Right"
+    table: "Extended Data Table 6a"
+    predicate: { version: 1, where: { type: concept, phrase: "right" } }
+
+  - query_id: find_frontal
+    label: "Frontal"
+    table: "Extended Data Table 6a"
+    predicate: { version: 1, where: { type: concept, phrase: "frontal" } }
+
+  - query_id: find_hyperintensity
+    label: "Hyperintensity"
+    table: "Extended Data Table 6a"
+    predicate: { version: 1, where: { type: concept, phrase: "hyperintensity" } }
+
+  - query_id: find_resection_cavity
+    label: "Resection cavity"
+    table: "Extended Data Table 6a"
+    predicate: { version: 1, where: { type: concept, phrase: "resection cavity" } }
+
+  - query_id: find_edema
+    label: "Edema"
+    table: "Extended Data Table 6a"
+    predicate: { version: 1, where: { type: concept, phrase: "edema" } }
+
+  - query_id: find_hemorrhage
+    label: "Hemorrhage"
+    table: "Extended Data Table 6b"
+    predicate: { version: 1, where: { type: concept, phrase: "hemorrhage" } }
+
+  - query_id: find_restricted_diffusion
+    label: "Restricted diffusion"
+    table: "Extended Data Table 6b"
+    predicate: { version: 1, where: { type: concept, phrase: "restricted diffusion" } }
+
+  - query_id: find_tumor_mass
+    label: "Tumor mass"
+    table: "Extended Data Table 6b"
+    predicate: { version: 1, where: { type: concept, phrase: "tumor mass" } }
+
+  - query_id: find_vasogenic_edema
+    label: "Vasogenic edema"
+    table: "Extended Data Table 6b"
+    predicate: { version: 1, where: { type: concept, phrase: "vasogenic edema" } }
+
+  - query_id: find_enhancing_lesion
+    label: "Enhancing lesion"
+    table: "Extended Data Table 6b"
+    predicate: { version: 1, where: { type: concept, phrase: "enhancing lesion" } }
+
+  - query_id: find_meningioma_anywhere
+    label: "Meningioma documented anywhere under the finding rule"
+    table: "Extended Data Table 6b"
+    predicate: { version: 1, where: { type: concept, phrase: "meningioma" } }
+
+  - query_id: find_glioblastoma_anywhere
+    label: "Glioblastoma documented anywhere under the finding rule"
+    table: "Extended Data Table 6b"
+    predicate: { version: 1, where: { type: concept, phrase: "glioblastoma" } }
+
+  - query_id: find_residual_disease
+    label: "Residual disease"
+    table: "Extended Data Table 6b"
+    predicate: { version: 1, where: { type: concept, phrase: "residual disease" } }
+
+  - query_id: find_hydrocephalus
+    label: "Hydrocephalus"
+    table: "Extended Data Table 6b"
+    predicate: { version: 1, where: { type: concept, phrase: "hydrocephalus" } }

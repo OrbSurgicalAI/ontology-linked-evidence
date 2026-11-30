@@ -1,0 +1,51 @@
+NON-COMMERCIAL ACADEMIC RESEARCH LICENSE
+
+Copyright (c) 2026 Project neuroArm (University of Calgary) and OrbSurgical Ltd.
+All rights reserved.
+
+This software and associated documentation files (the "Software") accompany the
+manuscript "Ontology-linked Evidence for Precision Medicine" by Marshal W.
+Kalynchuk, Nigam Lad, Rahul Singh, Sanju Lama, and Garnette R. Sutherland.
+
+1. Permitted Academic and Non-Commercial Research Use
+Permission is hereby granted, free of charge, to any person or qualified
+academic, educational, non-profit, or peer-review user obtaining a copy of this
+Software, to use, copy, execute, modify, and distribute the Software solely for
+non-commercial scientific research, peer review, academic teaching, and
+verification or replication of published research findings, subject to the
+conditions below.
+
+2. Commercial Use Prohibited
+You may not use, copy, modify, distribute, host, or incorporate the Software,
+in whole or in part, for any commercial purpose without prior written permission
+from OrbSurgical Ltd. Prohibited commercial purposes include, without
+limitation:
+  (a) selling, licensing, leasing, or charging a fee for access to the Software
+      or any derivative work or hosted service incorporating the Software;
+  (b) using the Software in commercial clinical operations, commercial
+      software-as-a-service platforms, commercial consulting, or commercial
+      pharmaceutical/biotechnology product development; or
+  (c) training, fine-tuning, distilling, or evaluating commercial machine
+      learning systems or commercial clinical informatics products.
+
+3. No Clinical or Medical Device Use
+The Software is provided strictly as a research reference implementation and has
+not been cleared or approved by Health Canada, the U.S. FDA, or any regulatory
+authority for clinical diagnosis, patient management, or treatment selection.
+
+4. Attribution and Notice Preservation
+All copies or substantial portions of the Software must retain the above
+copyright notice, this license notice, and citation to the associated
+publication.
+
+5. Disclaimer of Warranty and Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS, THE UNIVERSITY OF CALGARY, OR ORBSURGICAL LTD. BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE.
+
+For commercial licensing inquiries, contact the corresponding author or
+OrbSurgical Ltd., Calgary, Alberta, Canada.

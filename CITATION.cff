@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Ontology-linked Evidence for Precision Medicine"
+message: "Please cite the associated manuscript and software archive when using this code for academic research."
+type: software
+version: 1.0.0
+date-released: "2026-11-30"
+license: LicenseRef-NonCommercial-Academic-Research
+authors:
+  - family-names: Kalynchuk
+    given-names: Marshal W.
+    affiliation: "Project neuroArm, University of Calgary; OrbSurgical Ltd."
+  - family-names: Lad
+    given-names: Nigam
+    affiliation: "Project neuroArm, University of Calgary; OrbSurgical Ltd."
+  - family-names: Singh
+    given-names: Rahul
+    affiliation: "Project neuroArm, University of Calgary; OrbSurgical Ltd."
+  - family-names: Lama
+    given-names: Sanju
+    affiliation: "Project neuroArm, University of Calgary; OrbSurgical Ltd."
+  - family-names: Sutherland
+    given-names: Garnette R.
+    affiliation: "Project neuroArm, University of Calgary; OrbSurgical Ltd."

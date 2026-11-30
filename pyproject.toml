@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ontology-linked-evidence"
+version = "1.0.0"
+description = "Reference implementation and validation suite for 'Ontology-linked Evidence for Precision Medicine'"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Marshal W. Kalynchuk" },
+  { name = "Nigam Lad" },
+  { name = "Rahul Singh" },
+  { name = "Sanju Lama" },
+  { name = "Garnette R. Sutherland" },
+]
+dependencies = [
+  "pydantic>=2.6,<3.0",
+  "PyYAML>=6.0,<7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
